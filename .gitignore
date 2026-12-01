@@ -1,0 +1,17 @@
+.venv/
+wheelhouse/
+run/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.key
+*.sqlite*
+*.py[cod]
+.env
+.env.*
+*.pem
+*.pfx
+*.p12
+/pilot-assets/model.onnx
+/dist/
+/build/
