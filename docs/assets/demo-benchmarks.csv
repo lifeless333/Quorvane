@@ -1,0 +1,4 @@
+﻿run;duration_s;parallel_ms;verification_ms;rows;rows_verified;reassigned_to;paid_atoms
+1;27.02;103.15;0.57;9;3;2;8280000000
+2;27.418;100.05;0.78;9;3;2;8280000000
+3;26.876;111.24;0.57;9;3;2;8280000000
